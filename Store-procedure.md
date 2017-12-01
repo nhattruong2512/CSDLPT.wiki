@@ -1,5 +1,5 @@
 1. Thêm lớp
-`CREATE PROC [dbo].[sp_ThemLop]
+```CREATE PROC [dbo].[sp_ThemLop]
 @MALOP NCHAR(8),
 @TENLOP NVARCHAR(40),
 @MAKHOA NCHAR(8)
