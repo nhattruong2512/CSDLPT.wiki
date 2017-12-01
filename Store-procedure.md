@@ -1,5 +1,5 @@
-! 1. Thêm lớp
-```CREATE PROC [dbo].[sp_ThemLop]
+1. Thêm lớp
+`CREATE PROC [dbo].[sp_ThemLop]
 @MALOP NCHAR(8),
 @TENLOP NVARCHAR(40),
 @MAKHOA NCHAR(8)
@@ -7,7 +7,7 @@ AS
 BEGIN
 	INSERT INTO dbo.LOP( MALOP, TENLOP, MAKH)
 	VALUES  (@MALOP, @TENLOP, @MAKHOA)
-END```
+END`
 
 **2. Xóa lớp**
 ALTER PROC [dbo].[sp_XOALOP]
