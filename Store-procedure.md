@@ -9,16 +9,16 @@ BEGIN
 	VALUES  (@MALOP, @TENLOP, @MAKHOA)
 END
 ```
-**2. Xóa lớp**
-ALTER PROC [dbo].[sp_XOALOP]
+2. Xóa lớp
+```ALTER PROC [dbo].[sp_XOALOP]
 @MALOP NCHAR(8)
 AS
 BEGIN
 	DELETE FROM dbo.LOP WHERE MALOP = @MALOP
 END
-
-**3. Kiểm tra mã lớp**
-ALTER PROC [dbo].[sp_KTMALOP]
+```
+3. Kiểm tra mã lớp
+```ALTER PROC [dbo].[sp_KTMALOP]
 @MALOP NCHAR(8)
 AS
 BEGIN
@@ -29,9 +29,9 @@ BEGIN
 	ELSE
 		RETURN 0
 END
-
-**4. Kiểm tra tên lớp**
-ALTER PROC [dbo].[sp_KTTENLOP]
+```
+4. Kiểm tra tên lớp
+```ALTER PROC [dbo].[sp_KTTENLOP]
 @TENLOP NVARCHAR(40)
 AS
 BEGIN
@@ -40,3 +40,4 @@ BEGIN
 	ELSE IF EXISTS(SELECT TENLOP FROM LINK1.QLDSV.dbo.LOP WHERE TENLOP = @TENLOP)
 		SELECT TENLOP FROM LINK1.QLDSV.dbo.LOP WHERE TENLOP = @TENLOP
 END
+```
